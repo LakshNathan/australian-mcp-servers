@@ -113,7 +113,12 @@ Australian industry data provides:
 - Uber Australia MCP Server
 
 ### 🏥 Healthcare
-*Coming Soon - Contributions Welcome!*
+- **[HealthCoverCompare Australia MCP Server](https://healthcovercompare.com.au/open-data/)** ✅ **ACTIVE**
+  - Australian 2027 Medicare Benefits Schedule (MBS) item rebates, 272 Commonwealth-declared private hospitals, MLS/LHC calculators, and all 47 APRA-registered health funds
+  - **Author:** HealthCoverCompare Australia
+  - **Installation:** Streamable HTTP MCP endpoint `https://healthcovercompare.com.au/api/mcp` ([Open-Data & Schemas Repo](https://github.com/healthcovercompare/australian-health-insurance-open-data))
+
+*Planned - Contributions Welcome!*
 - Medibank MCP Server
 - Bupa Australia MCP Server
 - Health Direct MCP Server
